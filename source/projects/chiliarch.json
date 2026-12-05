@@ -1,0 +1,7 @@
+{
+  "name": "chiliarch",
+  "description": "仅出站的多智能体编排平台，提供 AI 督导、共享守护进程与 WebUI，支持 Codex、Claude Code 及自定义 Agent。",
+  "github": "https://github.com/69gg/chiliarch",
+  "tags": ["Python", "多智能体", "WebUI"],
+  "order": 1
+}
