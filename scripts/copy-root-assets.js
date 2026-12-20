@@ -20,6 +20,8 @@ for (const [source, target] of files) {
     fs.copyFileSync(source, target);
 }
 
+fs.cpSync(path.join(homepageDir, 'rclone-gdrive'), path.join(publicDir, 'rclone-gdrive'), { recursive: true });
+
 // Standalone pages share theme assets but belong to the site root.
 if (typeof hexo === 'undefined') {
     for (const page of ['guestbook', 'projects']) {
