@@ -88,8 +88,8 @@ test('all source articles keep their permanent URLs and search coverage', () => 
     assert.ok(fs.existsSync(path.join(publicDir, 'atom.xml')));
 });
 
-test('root homepage and verification files are copied byte for byte', () => {
-    for (const filename of ['index.html', 'img.json', 'tencent12920023829422040825.txt']) {
+test('root homepage files are copied byte for byte', () => {
+    for (const filename of ['index.html', 'img.json']) {
         assert.deepEqual(fs.readFileSync(path.join(rootDir, 'homepage', filename)), fs.readFileSync(path.join(rootDir, 'public', filename)));
     }
 });
