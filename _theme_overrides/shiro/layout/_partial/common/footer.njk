@@ -8,7 +8,7 @@
         {% if gates.needsRss %}<a href="{{ attr_url(safe_resource_url_for(gates.rssPath, '/atom.xml')) }}" target="_blank" rel="noopener noreferrer">{{ icon_rss() }} RSS</a>{% endif %}
     </nav>
     <div class="folio-colophon">
-        <p>© {{ escape_html(copyright_year(gates.siteConfig.since)) }} {{ escape_html(config.title) }}</p>
+        <p>© <span data-current-year>{{ escape_html(copyright_year(gates.siteConfig.since)) }}</span> {{ escape_html(config.title) }}. All rights reserved.</p>
     </div>
     <p class="folio-build">{{ build_info() }}</p>
 </footer>

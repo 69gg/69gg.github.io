@@ -18,6 +18,9 @@
             </div>
         </header>
         <main id="main-content" tabindex="-1">{% block content %}{% endblock %}</main>
+        <footer class="folio-project-footer">
+            <p>© <span data-current-year></span> Null. All rights reserved.</p>
+        </footer>
     </div>
     {% if gates.darkModeToggle %}
     <script defer{{ csp_nonce_attr(gates.shiroCspNonce) }} src="{{ attr_url(versioned_url('js/theme-toggle.min.js')) }}"></script>

@@ -23,5 +23,9 @@
     <a href="./privacy.html">Privacy Policy</a>
     <a href="./terms.html">Terms of Service</a>
   </nav>
+  <footer style="margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #e5e7eb; color: #666; font-size: 0.85rem; text-align: center;">
+    <p style="margin: 0;">© <span data-current-year></span> All rights reserved.</p>
+  </footer>
+  <script>document.querySelectorAll('[data-current-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });</script>
 </body>
 </html>

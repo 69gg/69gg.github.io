@@ -1,6 +1,9 @@
 (() => {
     'use strict';
 
+    const currentYear = String(new Date().getFullYear());
+    document.querySelectorAll('[data-current-year]').forEach((el) => { el.textContent = currentYear; });
+
     const config = JSON.parse(document.getElementById('noticeboard-config').textContent);
     const viewport = document.getElementById('noticeboard-viewport');
     const wallpaper = document.getElementById('noticeboard-wallpaper');

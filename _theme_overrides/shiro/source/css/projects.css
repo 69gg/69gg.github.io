@@ -121,6 +121,8 @@ html[data-folio-navigation] .folio-project-heading { animation: none; }
 .folio-project-links a:hover { text-decoration-color: currentColor; }
 .folio-project-links span { font-size: 14px; }
 .folio-projects-empty { display: grid; place-items: center; min-height: 45svh; margin: 0; color: var(--folio-masthead-ink); font-size: 15px; line-height: 1.9; text-align: center; }
+.folio-project-footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--folio-rule); text-align: center; color: var(--folio-masthead-ink); font-family: var(--folio-ui); font-size: 11px; opacity: .8; }
+.folio-project-footer p { margin: 0; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
     .folio-project-card:hover { transform: translateY(-3px); }
 }
@@ -132,4 +134,5 @@ html[data-folio-navigation] .folio-project-heading { animation: none; }
     .folio-project-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
     .folio-project-content { padding: 20px; }
     .folio-project-title { font-size: 21px; }
+    .folio-project-footer { margin-top: 32px; }
 }

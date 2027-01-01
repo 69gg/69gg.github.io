@@ -1,6 +1,9 @@
 (() => {
     'use strict';
 
+    const currentYear = String(new Date().getFullYear());
+    document.querySelectorAll('[data-current-year]').forEach((el) => { el.textContent = currentYear; });
+
     // Normalize index.html and trailing slashes without assuming the site's root.
     const normalize = (pathname) => decodeURI(pathname).replace(/index\.html$/, '').replace(/\/$/, '');
     const current = normalize(window.location.pathname);

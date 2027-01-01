@@ -14,7 +14,9 @@ body.folio-board { height: 100svh; min-height: 0; overflow: hidden; background: 
 .noticeboard-write:hover { transform: translateY(-3px) rotate(-1deg); box-shadow: 2px 7px 15px #2b1b2333; }
 .noticeboard button { cursor: pointer; }
 .noticeboard button:disabled { cursor: wait; opacity: .55; }
-.noticeboard-toolbar { position: absolute; z-index: 30; right: 28px; bottom: max(20px, env(safe-area-inset-bottom)); left: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; color: inherit; font-family: var(--folio-ui); font-size: 12px; pointer-events: none; }
+.noticeboard-toolbar { position: absolute; z-index: 30; right: 28px; bottom: max(26px, calc(env(safe-area-inset-bottom) + 20px)); left: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; color: inherit; font-family: var(--folio-ui); font-size: 12px; pointer-events: none; }
+.noticeboard-footer { position: fixed; z-index: 30; right: 0; bottom: max(6px, env(safe-area-inset-bottom)); left: 0; text-align: center; font-family: var(--folio-ui); font-size: 10px; line-height: 1.2; color: var(--folio-masthead-ink); opacity: .78; pointer-events: none; }
+.noticeboard-footer p { margin: 0; }
 .noticeboard-toolbar > .comment-network-hint { flex: 0 0 100%; color: inherit; font-size: 11px; line-height: 1.7; }
 .noticeboard-toolbar > .comment-network-hint span { display: inline-block; padding: 6px 10px; border-radius: 3px; background: var(--board-chrome); }
 .noticeboard-toolbar-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 10px; pointer-events: auto; }

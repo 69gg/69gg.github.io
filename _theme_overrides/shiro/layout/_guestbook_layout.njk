@@ -5,6 +5,9 @@
 <body class="folio-body folio-board">
     <a href="#main-content" class="shiro-skip-link">{{ escape_html(__('common.skip_to_content')) }}</a>
     <main id="main-content" tabindex="-1">{% block content %}{% endblock %}</main>
+    <footer class="noticeboard-footer">
+        <p>© <span data-current-year></span> Null. All rights reserved.</p>
+    </footer>
     {% if gates.darkModeToggle %}
     <script defer{{ csp_nonce_attr(gates.shiroCspNonce) }} src="{{ attr_url(versioned_url('js/theme-toggle.min.js')) }}"></script>
     {% endif %}

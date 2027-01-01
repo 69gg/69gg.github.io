@@ -110,6 +110,10 @@
             <div class="panel-cover--overlay cover-slate"></div>
         </div>
     </header>
+    <footer style="position: fixed; right: 0; bottom: max(12px, env(safe-area-inset-bottom)); left: 0; z-index: 1000; text-align: center; font-size: 12px; color: rgba(255, 255, 255, 0.72); pointer-events: none;">
+        <p style="margin: 0;">© <span data-current-year></span> Null. All rights reserved.</p>
+    </footer>
+    <script>document.querySelectorAll('[data-current-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });</script>
     <script src="https://unpkg.com/dmego-home-page@latest/assets/js/main.js"></script>
     <script src="/img.json?cb=getBingImages"></script>
 </body>
