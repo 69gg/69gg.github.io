@@ -1,7 +1,7 @@
 /* Paper notes on an open floral canvas; all chrome stays outside its camera. */
 html:has(.folio-board) { overflow: hidden; }
-body.folio-board { height: 100svh; min-height: 0; overflow: hidden; background: #a9b3c8; }
-.noticeboard { --board-note-width: 320px; --board-note-height: 440px; --board-new-note-width: 420px; --board-new-note-height: 560px; --board-reply-scale: .88; --board-chrome: #f9f7f0e0; --board-sidebar-width: min(340px, calc(100vw - 84px)); position: fixed; inset: 0; overflow: hidden; color: var(--folio-masthead-ink); }
+body.folio-board { height: 100svh; min-height: 0; overflow: hidden; background: #afb7cf; }
+.noticeboard { --board-note-width: 320px; --board-note-height: 440px; --board-new-note-width: 420px; --board-new-note-height: 560px; --board-reply-scale: .88; --board-chrome: #faf9f5e6; --board-sidebar-width: min(340px, calc(100vw - 84px)); position: fixed; inset: 0; overflow: hidden; color: var(--folio-masthead-ink); }
 .noticeboard-heading { position: absolute; z-index: 30; top: max(18px, env(safe-area-inset-top)); right: 28px; left: 28px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 16px; pointer-events: none; }
 .noticeboard-heading > :is(a, .noticeboard-controls) { pointer-events: auto; }
 #noticeboard-title { margin: 0; font-family: var(--folio-serif); font-size: 24px; font-weight: 500; letter-spacing: .18em; text-shadow: 0 1px 12px #ffffff60; }
@@ -57,7 +57,7 @@ body.folio-board { height: 100svh; min-height: 0; overflow: hidden; background: 
 .board-note-replies { display: grid; grid-template-columns: 100%; align-items: start; width: 100%; margin-top: -18px; }
 .board-note-replies > .board-branch { grid-area: 1 / 1; justify-self: start; margin-left: calc(var(--reply-anchor, 50%) - var(--note-width) / 2 + var(--note-x)); margin-top: var(--note-y); }
 .board-note { position: relative; display: flex; flex-direction: column; box-sizing: border-box; width: 100%; min-height: var(--note-height, var(--board-note-height)); padding: 38px 24px 20px; background: linear-gradient(175deg, #fff5, transparent 40%, #816a4320), var(--note-paper); color: var(--note-ink); box-shadow: 1px 4px 4px #3b281e30, 3px 12px 18px #3b281e1f, inset 0 1px 0 #fff8; transform: rotate(var(--note-turn)); transform-origin: 50% 18px; transition: transform var(--folio-motion-panel) var(--folio-ease), box-shadow var(--folio-motion-panel); animation: board-note-arrive 540ms var(--folio-ease) backwards; pointer-events: auto; cursor: default; }
-.board-note::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: url('../images/paper-handmade.webp') 0 0 / 120px repeat; mix-blend-mode: multiply; opacity: .58; }
+.board-note::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: url('../images/paper-handmade.webp') 0 0 / 120px repeat; mix-blend-mode: multiply; opacity: .42; filter: grayscale(1); }
 .board-note.is-located { outline: 2px solid var(--note-pin); outline-offset: 4px; }
 .board-note::after { content: ''; position: absolute; right: 3px; bottom: -2px; left: 8px; height: 8px; z-index: -1; background: #35272124; filter: blur(4px); transform: rotate(-2deg); }
 .board-note > * { position: relative; }
@@ -189,7 +189,9 @@ body.folio-board { height: 100svh; min-height: 0; overflow: hidden; background: 
 .noticeboard-markdown table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: .9em; }
 .noticeboard-markdown :is(th, td) { padding: .4em .7em; border: 1px solid var(--note-rule); }
 .noticeboard-markdown hr { margin-block: 1em; border: 0; border-top: 1px solid var(--note-rule); }
-html[data-theme='dark'] .noticeboard { --board-chrome: #28374cdd; }
+html[data-theme='dark'] body.folio-board { background: #2c3547; }
+html[data-theme='dark'] .noticeboard { --board-chrome: #1c2638e6; }
+html[data-theme='dark'] #noticeboard-title { text-shadow: 0 1px 14px #060b1488; }
 @keyframes board-loading-spin { to { transform: rotate(1turn); } }
 @keyframes board-note-arrive { from { opacity: 0; transform: rotate(calc(var(--note-turn) - 3deg)) translateY(-12px); } to { opacity: 1; transform: rotate(var(--note-turn)); } }
 @keyframes board-dialog-arrive { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: none; } }

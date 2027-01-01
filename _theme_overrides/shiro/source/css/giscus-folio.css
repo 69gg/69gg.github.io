@@ -2,15 +2,15 @@
 @import url('./giscus.min.css');
 
 main {
-    --folio-comment-ink: #3c465c;
-    --folio-comment-muted: #545d6e;
-    --folio-comment-accent: #4b6084;
+    --folio-comment-ink: #2c374e;
+    --folio-comment-muted: #596780;
+    --folio-comment-accent: #3b6199;
     --folio-comment-on-accent: #fff;
-    --folio-comment-rule: #74809b36;
-    --folio-comment-inset: #edf0f4;
-    --folio-comment-overlay: #f6f5f1;
-    --folio-comment-wash: #dde2eb7a;
-    --folio-comment-button: #e8edf4;
+    --folio-comment-rule: #697ea333;
+    --folio-comment-inset: #eef3f9;
+    --folio-comment-overlay: #faf9f5;
+    --folio-comment-wash: #e3ecf780;
+    --folio-comment-button: #e9eff7;
 
     --color-fg-default: var(--folio-comment-ink);
     --color-fg-muted: var(--folio-comment-muted);
@@ -64,15 +64,15 @@ main {
 /* Shiro synchronizes the iframe's color-scheme with the site's theme. */
 @media (prefers-color-scheme: dark) {
     main {
-        --folio-comment-ink: #edf1f8;
-        --folio-comment-muted: #cad3e1;
-        --folio-comment-accent: #c0d2ec;
-        --folio-comment-on-accent: #24364f;
-        --folio-comment-rule: #c7d2e02e;
-        --folio-comment-inset: #2c3b51;
-        --folio-comment-overlay: #34435a;
-        --folio-comment-wash: #c3d1e51a;
-        --folio-comment-button: #3e506b;
+        --folio-comment-ink: #e8eff9;
+        --folio-comment-muted: #a0b3cd;
+        --folio-comment-accent: #82b6f4;
+        --folio-comment-on-accent: #142033;
+        --folio-comment-rule: #9eb9de2b;
+        --folio-comment-inset: #162030;
+        --folio-comment-overlay: #1c2638;
+        --folio-comment-wash: #8cb2e31c;
+        --folio-comment-button: #26344b;
     }
 }
 

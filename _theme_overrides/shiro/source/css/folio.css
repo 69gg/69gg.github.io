@@ -16,26 +16,26 @@
     --folio-flower-turn: 4.5deg;
     --folio-frame-inset: 25px;
     --folio-corner-size: 102px;
-    --folio-frame-line: #fffaf0;
-    --folio-paper: #f6f5f1;
-    --folio-paper-grain-opacity: .7;
+    --folio-frame-line: #fcfbf7;
+    --folio-paper: #faf9f5;
+    --folio-paper-grain-opacity: .45;
     --folio-paper-grain-blend: multiply;
-    --folio-paper-grain-filter: contrast(1.12);
+    --folio-paper-grain-filter: grayscale(1) contrast(1.08);
     --folio-pattern-opacity: 1;
     --folio-flower-opacity: 1;
-    --folio-surround-filter: none;
-    --folio-paper-highlight: #ffffff60;
-    --folio-paper-edge-light: #ffffffed;
-    --folio-paper-edge-shade: #64728c33;
-    --folio-paper-contact: #4551667a;
-    --folio-paper-shadow: #29273945;
-    --folio-masthead-ink: #30394e;
-    --folio-ink: #3c465c;
-    --folio-muted: #545d6e;
-    --folio-accent: #4b6084;
-    --folio-gold: #a58a66;
-    --folio-rule: #74809b36;
-    --folio-wash: #dde2eb7a;
+    --folio-surround-filter: brightness(1.14) saturate(1.18);
+    --folio-paper-highlight: #ffffff75;
+    --folio-paper-edge-light: #fffffff2;
+    --folio-paper-edge-shade: #6b7d9e29;
+    --folio-paper-contact: #3f4f6e5c;
+    --folio-paper-shadow: #26355230;
+    --folio-masthead-ink: #24314a;
+    --folio-ink: #2c374e;
+    --folio-muted: #596780;
+    --folio-accent: #3b6199;
+    --folio-gold: #ad8c59;
+    --folio-rule: #697ea333;
+    --folio-wash: #e3ecf780;
     --folio-content-width: 1040px;
     --folio-gutter: 40px;
     --folio-ease: cubic-bezier(.22, 1, .36, 1);
@@ -72,38 +72,38 @@
     --color-focus-ring: var(--folio-accent);
     --color-bg-panel: var(--folio-paper);
     --color-bg-inset: var(--folio-wash);
-    --color-code-bg: #f0ebee;
-    --color-code-gutter: #e9e3e9;
-    --color-code-keyword: #77508b;
-    --color-scrollbar-thumb: #a99db4;
+    --color-code-bg: #f1f4f9;
+    --color-code-gutter: #e7edf5;
+    --color-code-keyword: #6d4f96;
+    --color-scrollbar-thumb: #95a7c2;
     --color-scrollbar-track: var(--folio-paper);
 }
 html[data-theme='dark'] {
-    --folio-paper: #34435a;
-    --folio-paper-grain-opacity: .58;
+    --folio-paper: #1c2638;
+    --folio-paper-grain-opacity: .22;
     --folio-paper-grain-blend: screen;
-    --folio-paper-grain-filter: invert(1) contrast(1.12);
-    --folio-surround-filter: brightness(.75) saturate(.92);
-    --folio-paper-highlight: #e7e4db12;
-    --folio-paper-edge-light: #dce6f366;
-    --folio-paper-edge-shade: #15233b7a;
-    --folio-paper-contact: #101e3e99;
-    --folio-paper-shadow: #08132c66;
-    --folio-masthead-ink: #f4f0e7;
-    --folio-ink: #edf1f8;
-    --folio-muted: #cad3e1;
-    --folio-accent: #d1dff3;
-    --folio-gold: #c7b992;
-    --folio-rule: #c7d2e02e;
-    --folio-wash: #c3d1e51a;
-    --color-code-bg: #253247;
-    --color-code-gutter: #2e3b50;
-    --color-code-keyword: #c6ade6;
-    --color-code-string: #aec5b3;
-    --color-code-number: #d6bd9e;
-    --color-code-attr: #d6bd9e;
-    --color-scrollbar-track: #273950;
-    --color-scrollbar-thumb: #8797b1;
+    --folio-paper-grain-filter: grayscale(1) invert(1) contrast(1.12);
+    --folio-surround-filter: contrast(1.08) brightness(.41) saturate(1.82) hue-rotate(-12deg);
+    --folio-paper-highlight: #e6f0ff0d;
+    --folio-paper-edge-light: #c8dcfa47;
+    --folio-paper-edge-shade: #0a122185;
+    --folio-paper-contact: #060d1b9e;
+    --folio-paper-shadow: #0409147a;
+    --folio-masthead-ink: #f0f4fc;
+    --folio-ink: #e8eff9;
+    --folio-muted: #a0b3cd;
+    --folio-accent: #82b6f4;
+    --folio-gold: #dec792;
+    --folio-rule: #9eb9de2b;
+    --folio-wash: #8cb2e31c;
+    --color-code-bg: #151e2d;
+    --color-code-gutter: #1b2638;
+    --color-code-keyword: #cab2f2;
+    --color-code-string: #9fd6b6;
+    --color-code-number: #e6c594;
+    --color-code-attr: #e6c594;
+    --color-scrollbar-track: #172030;
+    --color-scrollbar-thumb: #5c7291;
 }
 html { scroll-padding-top: 32px; background: var(--folio-paper); }
 body.folio-body {
@@ -402,17 +402,17 @@ html:not(.js) .folio-actions { display: none; }
 .folio-footer a:hover { color: var(--folio-accent); }
 .folio-colophon { display: flex; justify-content: center; gap: 10px; font-family: var(--folio-ui); font-size: 11px; color: var(--folio-muted); }
 .folio-build { font-family: var(--folio-ui); font-size: 9px; color: var(--folio-muted); opacity: .8; margin-top: 10px; letter-spacing: .025em; }
-.folio-body .back-to-top { background: var(--folio-paper); color: var(--folio-accent); border: 1px solid var(--folio-rule); box-shadow: 0 2px 16px #29203610; }
+.folio-body .back-to-top { background: var(--folio-paper); color: var(--folio-accent); border: 1px solid var(--folio-rule); box-shadow: 0 2px 16px var(--folio-paper-shadow); }
 .folio-body .progress-bar { background: var(--folio-accent); }
 .folio-guestbook .folio-article-header { margin-bottom: 28px; }
 .folio-guestbook-intro.prose-shiro { margin-top: 18px; color: var(--folio-muted); font-size: 17px; line-height: 1.9; }
 .folio-guestbook-intro.prose-shiro p { margin: 0; }
 .folio-guestbook .giscus { margin-top: 0; padding-top: 0; border-top: 0; min-height: 320px; }
 .folio-article .giscus { border-color: var(--folio-rule); }
-html[data-theme='dark'] .folio-frame { opacity: .72; }
-html[data-theme='dark'] .folio-garden { opacity: .6; }
-html[data-theme='dark'] .folio-body .progress-bar { background: var(--folio-masthead-ink); }
-html[data-theme='dark'] .folio-foreground .folio-petal { filter: brightness(1.35); }
+html[data-theme='dark'] .folio-frame { opacity: .62; }
+html[data-theme='dark'] .folio-garden { opacity: .55; }
+html[data-theme='dark'] .folio-body .progress-bar { background: var(--folio-accent); }
+html[data-theme='dark'] .folio-foreground .folio-petal { filter: brightness(.95) saturate(.92); }
 html[data-folio-paused] :is(.folio-flowers, .folio-petal) { animation-play-state: paused; }
 /* Keep fixed article controls outside transformed ancestors. Only the empty
    paper decoration moves; the main article uses an opacity entrance. */
